@@ -1,0 +1,22 @@
+﻿# Dossier de compilation (énorme, entièrement régénérable)
+/target/
+
+# RustRover / JetBrains
+.idea/
+*.iml
+
+# VS Code (si tu l'utilises aussi)
+.vscode/
+
+# Fichiers de debug et de profilage
+**/*.rs.bk
+*.pdb
+perf.data*
+flamegraph.svg
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Variables d'environnement locales
+.env
